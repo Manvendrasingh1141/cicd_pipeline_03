@@ -1,0 +1,8 @@
+services:
+  cicd_pipeline_03:
+    container_name: cicd_pipeline_03
+    build: .
+    ports:
+      - "5001:3001"
+    env_file:
+      - .env
