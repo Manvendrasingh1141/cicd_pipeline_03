@@ -9,7 +9,7 @@ app.get('/health', (req, res) => {
 });
 
 app.get('/', (req, res) => {
-  res.status(200).send('cicd_pipeline_v1');
+  res.status(200).send('cicd_pipeline_03 is successfully deployed on AWS EC2 instance using GitHub Actions and CodePipeline');
 });
 
 app.listen(PORT, () => {
